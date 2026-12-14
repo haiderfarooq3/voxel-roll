@@ -1,0 +1,12 @@
+{
+  "name": "fox-roll",
+  "model": "fox",
+  "seed": 7,
+  "duration": 27,
+  "fps": 30,
+  "hook": "WHAT WILL IT ROLL INTO?",
+  "hookSmall": "WHAT WILL IT BECOME?",
+  "azimuth": 0.3,
+  "endAzimuth": 0.42,
+  "look": { "floorA": "#cfe3d3", "floorB": "#bdd6c4", "sky": "#e7f1ea" }
+}
