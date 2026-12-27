@@ -30,4 +30,4 @@ In Claude Code, put this folder in `~/.claude/skills/voxel-roll` and ask for "a 
 
 MIT. The Fredoka font is under the SIL Open Font License (see `engine/fonts/Fredoka-OFL.txt`).
 
-Want one made for your product or channel instead? [Pick a style and say what it's for](https://haiderfarooq.dev/content#start).
+Want one made for your product or channel instead? [Pick a style and say what it's for](https://haiderfarooq.dev/content#start). Or ask for [a style of your own](https://haiderfarooq.dev/content?style=own#start), as finished videos or as a skill like this one.
